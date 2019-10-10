@@ -1,4 +1,4 @@
-Le python est un serpent dont le venin n'est pas venimeux. Si un jour un python vous veut du mal, il viendra tout simplement s'enrouler autour de vous pour vous étouffer. Ici on va s’intéresser à son homographe qui est moins mortel (?) : le python, un langage de programmation créé en ce début de dernière décennie du vingtième siècle.
+Le python est un serpent dont le venin n'est pas venimeux. Si un jour un python vous veut du mal, il viendra tout simplement s'enrouler autour de vous pour vous étouffer. Ici on va s’intéresser à son homographe qui est moins mortel (?) : le python, un langage de programmation créé au début de dernière décennie du vingtième siècle.
 
 Le script de la capsule temporelle est développé en python et est un fork d'un autre projet, confess (à retrouver juste [ici](https://github.com/julienweiss/audio_confess)).
 
